@@ -4,7 +4,7 @@ import { useState } from 'react'
 
 export default function PromptsPage() {
   const [selectedCategory, setSelectedCategory] = useState('all')
-  const [selectedPrompt, setSelectedPrompt] = useState(null)
+  const [selectedPrompt, setSelectedPrompt] = useState<any>(null)
 
   const categories = [
     { id: 'all', name: 'All Categories', icon: '📂' },
