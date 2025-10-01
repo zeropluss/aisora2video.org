@@ -1,0 +1,227 @@
+{
+  "categories": [
+    {
+      "id": "ecommerce",
+      "name": {
+        "en": "E-commerce",
+        "zh": "电商零售"
+      },
+      "description": {
+        "en": "Product showcases and marketing videos",
+        "zh": "产品展示和营销视频"
+      },
+      "icon": "🛒",
+      "promptCount": 20,
+      "subcategories": [
+        {
+          "id": "product-showcase",
+          "name": {
+            "en": "Product Showcase",
+            "zh": "产品展示"
+          }
+        },
+        {
+          "id": "fashion",
+          "name": {
+            "en": "Fashion & Apparel",
+            "zh": "服装鞋帽"
+          }
+        },
+        {
+          "id": "food",
+          "name": {
+            "en": "Food & Beverage",
+            "zh": "食品饮料"
+          }
+        },
+        {
+          "id": "home",
+          "name": {
+            "en": "Home & Living",
+            "zh": "家居用品"
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-creation",
+      "name": {
+        "en": "Content Creation",
+        "zh": "内容创作"
+      },
+      "description": {
+        "en": "B-roll footage and video elements",
+        "zh": "B-roll素材和视频元素"
+      },
+      "icon": "🎬",
+      "promptCount": 20,
+      "subcategories": [
+        {
+          "id": "b-roll",
+          "name": {
+            "en": "B-roll Footage",
+            "zh": "B-roll素材"
+          }
+        },
+        {
+          "id": "intro-outro",
+          "name": {
+            "en": "Intro & Outro",
+            "zh": "片头片尾"
+          }
+        },
+        {
+          "id": "transitions",
+          "name": {
+            "en": "Transitions",
+            "zh": "转场特效"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": {
+        "en": "Marketing",
+        "zh": "商业营销"
+      },
+      "description": {
+        "en": "Brand advertising and corporate promotion",
+        "zh": "品牌广告和企业宣传"
+      },
+      "icon": "📱",
+      "promptCount": 20,
+      "subcategories": [
+        {
+          "id": "brand-ads",
+          "name": {
+            "en": "Brand Advertising",
+            "zh": "品牌广告"
+          }
+        },
+        {
+          "id": "corporate",
+          "name": {
+            "en": "Corporate Promotion",
+            "zh": "企业宣传"
+          }
+        },
+        {
+          "id": "events",
+          "name": {
+            "en": "Event Promotion",
+            "zh": "活动推广"
+          }
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": {
+        "en": "Architecture",
+        "zh": "建筑设计"
+      },
+      "description": {
+        "en": "Building tours and interior showcases",
+        "zh": "建筑漫游和室内展示"
+      },
+      "icon": "🏗️",
+      "promptCount": 20,
+      "subcategories": [
+        {
+          "id": "building-tours",
+          "name": {
+            "en": "Building Tours",
+            "zh": "建筑漫游"
+          }
+        },
+        {
+          "id": "interior",
+          "name": {
+            "en": "Interior Design",
+            "zh": "室内设计"
+          }
+        },
+        {
+          "id": "concepts",
+          "name": {
+            "en": "Concept Visualization",
+            "zh": "概念方案"
+          }
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": {
+        "en": "Education",
+        "zh": "教育科普"
+      },
+      "description": {
+        "en": "Concept explanation and experiment demonstration",
+        "zh": "概念解释和实验演示"
+      },
+      "icon": "📚",
+      "promptCount": 20,
+      "subcategories": [
+        {
+          "id": "concepts",
+          "name": {
+            "en": "Concept Explanation",
+            "zh": "概念解释"
+          }
+        },
+        {
+          "id": "experiments",
+          "name": {
+            "en": "Experiment Demo",
+            "zh": "实验演示"
+          }
+        },
+        {
+          "id": "history",
+          "name": {
+            "en": "Historical Recreation",
+            "zh": "历史重现"
+          }
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "name": {
+        "en": "Art & Creative",
+        "zh": "艺术创意"
+      },
+      "description": {
+        "en": "Abstract art and experimental imagery",
+        "zh": "抽象艺术和实验影像"
+      },
+      "icon": "🎨",
+      "promptCount": 20,
+      "subcategories": [
+        {
+          "id": "abstract",
+          "name": {
+            "en": "Abstract Art",
+            "zh": "抽象艺术"
+          }
+        },
+        {
+          "id": "experimental",
+          "name": {
+            "en": "Experimental",
+            "zh": "实验影像"
+          }
+        },
+        {
+          "id": "conceptual",
+          "name": {
+            "en": "Conceptual",
+            "zh": "概念表达"
+          }
+        }
+      ]
+    }
+  ]
+}

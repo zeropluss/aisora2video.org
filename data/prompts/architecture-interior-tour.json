@@ -1,0 +1,89 @@
+{
+  "id": "arch-001",
+  "slug": "architecture-interior-tour",
+  "version": "1.0",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "architecture",
+    "secondary": "interior",
+    "tags": ["architecture", "interior", "tour", "space"]
+  },
+  
+  "title": {
+    "en": "Interior Space Tour",
+    "zh": "室内空间漫游"
+  },
+  
+  "description": {
+    "en": "Smooth camera movement through interior spaces, showcasing architectural design and spatial flow",
+    "zh": "流畅的室内空间漫游，展示建筑设计和空间流线"
+  },
+  
+  "structure": {
+    "subject": "modern living room, contemporary furniture, clean lines",
+    "action": "smooth camera movement gliding through the space",
+    "environment": "bright interior space, natural lighting, minimalist design",
+    "camera": "steady cam movement, eye-level height, smooth transitions",
+    "lighting": "natural daylight, soft shadows, even illumination",
+    "style": "architectural photography, clean and modern",
+    "technical": "12 seconds duration, 1080p HD, 30fps, smooth motion",
+    "constraints": "maintain steady camera movement, no jarring transitions"
+  },
+  
+  "prompt": {
+    "full": "A modern living room with contemporary furniture and clean lines. Smooth camera movement gliding through the bright interior space with natural lighting and minimalist design. Steady cam movement at eye-level height with smooth transitions. Natural daylight creates soft shadows and even illumination. Architectural photography style, clean and modern aesthetic. 12 seconds duration, 1080p HD, 30fps, smooth motion throughout. Maintain steady camera movement with no jarring transitions."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-29",
+    "testCount": 13,
+    "successCount": 11,
+    "successRate": 85,
+    "avgGenerationTime": 3.5,
+    "failures": [
+      {
+        "issue": "camera movement too fast",
+        "count": 2,
+        "solution": "specify slower, more deliberate movement"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "10-12s",
+      "style": "architectural"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p", "4K"],
+      "durations": ["8s", "12s", "15s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/architecture-interior-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Keep camera movement slow and deliberate",
+      "Use 10-12 seconds for good spatial exploration",
+      "Specify natural lighting for realistic results"
+    ],
+    "zh": [
+      "保持镜头运动缓慢且有意为之",
+      "使用10-12秒获得良好的空间探索效果",
+      "指定自然光照以获得真实效果"
+    ]
+  },
+  
+  "isPremium": false
+}

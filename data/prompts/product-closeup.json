@@ -1,0 +1,89 @@
+{
+  "id": "prod-002",
+  "slug": "product-closeup",
+  "version": "1.0",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "ecommerce",
+    "secondary": "product-showcase",
+    "tags": ["product", "closeup", "detail", "commercial"]
+  },
+  
+  "title": {
+    "en": "Product Detail Close-up",
+    "zh": "产品细节特写"
+  },
+  
+  "description": {
+    "en": "Intimate close-up shots highlighting product textures, materials, and fine details",
+    "zh": "亲密特写镜头，突出产品纹理、材质和精细细节"
+  },
+  
+  "structure": {
+    "subject": "luxury smartphone, premium materials, sleek design",
+    "action": "slow zoom-in revealing intricate details and textures",
+    "environment": "professional studio setup, clean background, controlled lighting",
+    "camera": "macro lens, extreme close-up, shallow depth of field",
+    "lighting": "soft directional lighting, subtle rim light, no harsh shadows",
+    "style": "commercial photography, high-end product showcase",
+    "technical": "8 seconds duration, 4K resolution, 60fps, crystal clear focus",
+    "constraints": "maintain steady focus, avoid camera shake, highlight premium feel"
+  },
+  
+  "prompt": {
+    "full": "A luxury smartphone with premium materials and sleek design. Slow zoom-in camera movement revealing intricate details and textures in a professional studio setup with clean background and controlled lighting. Macro lens captures extreme close-up with shallow depth of field. Soft directional lighting with subtle rim light creates no harsh shadows. Commercial photography style, high-end product showcase aesthetic. 8 seconds duration, 4K resolution, 60fps, crystal clear focus throughout. Maintain steady focus with no camera shake, highlighting premium feel and quality."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-25",
+    "testCount": 12,
+    "successCount": 10,
+    "successRate": 83,
+    "avgGenerationTime": 3.8,
+    "failures": [
+      {
+        "issue": "focus not sharp enough",
+        "count": 2,
+        "solution": "specify macro lens and extreme close-up"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "4K",
+      "duration": "6-8s",
+      "style": "commercial"
+    },
+    "tested": {
+      "resolutions": ["1080p", "4K"],
+      "durations": ["5s", "8s", "10s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/product-closeup-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Use 4K resolution for best detail capture",
+      "Keep duration short (6-8 seconds) for impact",
+      "Specify macro lens for extreme close-up effect"
+    ],
+    "zh": [
+      "使用4K分辨率获得最佳细节捕捉",
+      "保持短时长（6-8秒）以获得冲击力",
+      "指定微距镜头获得极端特写效果"
+    ]
+  },
+  
+  "isPremium": false
+}

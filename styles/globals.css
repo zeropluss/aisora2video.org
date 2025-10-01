@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* === 主色系 === */
+  --color-primary-50: 236 254 255;    /* #ECFEFF */
+  --color-primary-100: 207 250 254;   /* #CFFAFE */
+  --color-primary-200: 165 243 252;   /* #A5F3FC */
+  --color-primary-300: 103 232 249;   /* #67E8F9 */
+  --color-primary-400: 34 211 238;    /* #22D3EE */
+  --color-primary-500: 6 182 212;     /* #06B6D4 */
+  --color-primary-600: 8 145 178;     /* #0891B2 */
+  --color-primary-700: 14 116 144;    /* #0E7490 */
+  --color-primary-800: 21 94 117;     /* #155E75 */
+  --color-primary-900: 22 78 99;      /* #164E63 */
+
+  /* === 强调色系 === */
+  --color-accent-50: 255 247 237;     /* #FFF7ED */
+  --color-accent-100: 255 237 213;    /* #FFEDD5 */
+  --color-accent-200: 254 215 170;    /* #FED7AA */
+  --color-accent-300: 253 186 116;    /* #FDBA74 */
+  --color-accent-400: 251 146 60;     /* #FB923C */
+  --color-accent-500: 249 115 22;     /* #F97316 */
+  --color-accent-600: 234 88 12;      /* #EA580C */
+  --color-accent-700: 194 65 12;      /* #C2410C */
+
+  /* === 语义化变量 === */
+  --color-bg-base: 255 255 255;       /* 主背景 */
+  --color-bg-subtle: 248 250 252;     /* 微妙背景 */
+  --color-bg-muted: 241 245 249;      /* 柔和背景 */
+  
+  --color-text-primary: 15 23 42;     /* 主文字 */
+  --color-text-secondary: 51 65 85;   /* 次要文字 */
+  --color-text-tertiary: 100 116 139; /* 辅助文字 */
+  
+  --color-border-light: 226 232 240;  /* 浅边框 */
+  --color-border-default: 203 213 225; /* 默认边框 */
+  --color-border-strong: 148 163 184; /* 深边框 */
+
+  /* === 状态色 === */
+  --color-success: 16 185 129;        /* #10B981 */
+  --color-warning: 245 158 11;        /* #F59E0B */
+  --color-error: 239 68 68;           /* #EF4444 */
+  --color-info: 59 130 246;           /* #3B82F6 */
+
+  /* === 间距系统 === */
+  --spacing-xs: 0.5rem;    /* 8px */
+  --spacing-sm: 0.75rem;   /* 12px */
+  --spacing-md: 1rem;      /* 16px */
+  --spacing-lg: 1.5rem;    /* 24px */
+  --spacing-xl: 2rem;      /* 32px */
+  --spacing-2xl: 3rem;     /* 48px */
+  --spacing-3xl: 4rem;     /* 64px */
+
+  /* === 圆角 === */
+  --radius-sm: 0.375rem;   /* 6px */
+  --radius-md: 0.5rem;     /* 8px */
+  --radius-lg: 0.75rem;    /* 12px */
+  --radius-xl: 1rem;       /* 16px */
+
+  /* === 阴影 === */
+  --shadow-soft: 0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04);
+  --shadow-medium: 0 4px 20px -2px rgba(0, 0, 0, 0.08), 0 12px 25px -5px rgba(0, 0, 0, 0.06);
+  --shadow-strong: 0 10px 40px -5px rgba(0, 0, 0, 0.12), 0 20px 50px -10px rgba(0, 0, 0, 0.10);
+
+  /* === 过渡 === */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* === 暗色模式（可选，Phase 2 添加）=== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-base: 15 23 42;
+    --color-bg-subtle: 30 41 59;
+    --color-bg-muted: 51 65 85;
+    
+    --color-text-primary: 248 250 252;
+    --color-text-secondary: 226 232 240;
+    --color-text-tertiary: 148 163 184;
+  }
+}
+
+/* === 全局基础样式 === */
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+  
+  body {
+    @apply bg-white text-slate-700 antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-slate-900 font-semibold;
+  }
+}
+
+/* === 自定义工具类 === */
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-gradient-to-r from-primary-600 to-primary-400 bg-clip-text text-transparent;
+  }
+  
+  .text-gradient-accent {
+    @apply bg-gradient-to-r from-accent-600 to-accent-400 bg-clip-text text-transparent;
+  }
+  
+  .bg-gradient-primary {
+    @apply bg-gradient-to-br from-primary-500 to-primary-700;
+  }
+  
+  .bg-gradient-accent {
+    @apply bg-gradient-to-br from-accent-500 to-accent-700;
+  }
+  
+  .card-shadow {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .card-shadow-hover {
+    box-shadow: var(--shadow-medium);
+  }
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

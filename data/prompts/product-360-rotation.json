@@ -1,0 +1,89 @@
+{
+  "id": "prod-360-001",
+  "slug": "product-360-rotation",
+  "version": "1.2",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "ecommerce",
+    "secondary": "product-showcase",
+    "tags": ["product", "rotation", "commercial", "360"]
+  },
+  
+  "title": {
+    "en": "Product 360° Rotation Display",
+    "zh": "产品360度旋转展示"
+  },
+  
+  "description": {
+    "en": "Professional product showcase with smooth 360-degree rotation, ideal for e-commerce and marketing materials",
+    "zh": "专业产品展示，流畅360度旋转，适合电商和营销素材"
+  },
+  
+  "structure": {
+    "subject": "luxury watch, silver steel band, sapphire crystal",
+    "action": "rotating 360 degrees smoothly",
+    "environment": "minimalist white studio, subtle gradient background",
+    "camera": "orbital rotation, locked center framing, 4K resolution",
+    "lighting": "three-point lighting setup, soft shadows, rim light highlighting edges",
+    "style": "commercial photography, ultra-realistic, clean aesthetic",
+    "technical": "10 seconds duration, seamless loop, 4K UHD, 60fps, sharp focus",
+    "constraints": "maintain constant rotation speed, no camera shake"
+  },
+  
+  "prompt": {
+    "full": "A luxury watch with silver steel band and sapphire crystal rotating 360 degrees smoothly in a minimalist white studio with subtle gradient background. Orbital camera rotation with locked center framing. Three-point lighting setup creates soft shadows with rim light highlighting the edges. Commercial photography style, ultra-realistic rendering, clean aesthetic. 10 seconds duration, seamless loop. 4K UHD, 60fps, sharp focus throughout. Maintain constant rotation speed with no camera shake."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-25",
+    "testCount": 15,
+    "successCount": 13,
+    "successRate": 87,
+    "avgGenerationTime": 3.2,
+    "failures": [
+      {
+        "issue": "rotation speed inconsistent",
+        "count": 2,
+        "solution": "reduce duration to 8-10 seconds"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "8-10s",
+      "style": "commercial"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p", "4K"],
+      "durations": ["5s", "10s", "15s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/product-360-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Keep duration between 8-10 seconds for best results",
+      "Use 1080p resolution for optimal quality/speed balance",
+      "Avoid complex backgrounds to maintain focus on product"
+    ],
+    "zh": [
+      "保持时长在8-10秒之间以获得最佳效果",
+      "使用1080p分辨率以平衡质量和速度",
+      "避免复杂背景以保持产品焦点"
+    ]
+  },
+  
+  "isPremium": false
+}

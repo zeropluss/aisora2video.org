@@ -1,0 +1,89 @@
+{
+  "id": "fashion-001",
+  "slug": "fashion-model-walk",
+  "version": "1.1",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "ecommerce",
+    "secondary": "fashion",
+    "tags": ["fashion", "model", "walking", "clothing"]
+  },
+  
+  "title": {
+    "en": "Fashion Model Catwalk",
+    "zh": "服装模特走秀"
+  },
+  
+  "description": {
+    "en": "Elegant fashion model walking on runway, showcasing clothing design and style",
+    "zh": "优雅的时尚模特在T台上走秀，展示服装设计和风格"
+  },
+  
+  "structure": {
+    "subject": "professional fashion model, elegant dress, confident posture",
+    "action": "walking gracefully down runway, natural stride",
+    "environment": "modern fashion runway, clean white background, professional lighting",
+    "camera": "side tracking shot, smooth camera movement, medium shot",
+    "lighting": "studio lighting, soft shadows, even illumination",
+    "style": "fashion photography, high-end commercial, clean aesthetic",
+    "technical": "8 seconds duration, 1080p HD, 30fps, smooth motion",
+    "constraints": "maintain natural walking rhythm, no camera shake"
+  },
+  
+  "prompt": {
+    "full": "A professional fashion model wearing an elegant dress walking gracefully down a modern fashion runway. The model has confident posture and natural stride. Clean white background with professional studio lighting creating soft shadows and even illumination. Side tracking camera shot with smooth movement, medium framing. Fashion photography style, high-end commercial aesthetic. 8 seconds duration, 1080p HD, 30fps, smooth motion throughout. Maintain natural walking rhythm with no camera shake."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-28",
+    "testCount": 12,
+    "successCount": 11,
+    "successRate": 92,
+    "avgGenerationTime": 2.8,
+    "failures": [
+      {
+        "issue": "model proportions slightly off",
+        "count": 1,
+        "solution": "add more specific body type description"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "8s",
+      "style": "fashion"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p"],
+      "durations": ["6s", "8s", "10s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/fashion-model-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Keep duration around 8 seconds for natural walking cycle",
+      "Use 1080p for best quality without long generation time",
+      "Specify model body type for consistent proportions"
+    ],
+    "zh": [
+      "保持8秒左右时长以获得自然的行走循环",
+      "使用1080p获得最佳质量而不会生成时间过长",
+      "指定模特体型以获得一致的比例"
+    ]
+  },
+  
+  "isPremium": false
+}

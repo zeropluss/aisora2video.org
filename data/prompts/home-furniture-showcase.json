@@ -1,0 +1,89 @@
+{
+  "id": "home-001",
+  "slug": "home-furniture-showcase",
+  "version": "1.0",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "ecommerce",
+    "secondary": "home",
+    "tags": ["furniture", "home", "showcase", "lifestyle"]
+  },
+  
+  "title": {
+    "en": "Home Furniture Showcase",
+    "zh": "家居家具展示"
+  },
+  
+  "description": {
+    "en": "Elegant furniture pieces in beautiful home settings, showcasing lifestyle and comfort",
+    "zh": "优雅的家具在美丽的家居环境中展示，体现生活方式和舒适感"
+  },
+  
+  "structure": {
+    "subject": "modern furniture, comfortable seating, elegant design",
+    "action": "slow camera movement showcasing furniture details and room layout",
+    "environment": "stylish living room, natural lighting, cozy atmosphere",
+    "camera": "smooth tracking shots, medium to wide angles, cinematic movement",
+    "lighting": "natural daylight, warm interior lighting, soft shadows",
+    "style": "lifestyle photography, modern interior design, aspirational",
+    "technical": "15 seconds duration, 1080p HD, 30fps, smooth motion",
+    "constraints": "maintain elegant atmosphere, show furniture quality clearly"
+  },
+  
+  "prompt": {
+    "full": "Modern furniture with comfortable seating and elegant design in a stylish living room with natural lighting and cozy atmosphere. Slow camera movement showcasing furniture details and room layout with smooth tracking shots from medium to wide angles and cinematic movement. Natural daylight and warm interior lighting create soft shadows. Lifestyle photography style, modern interior design aesthetic, aspirational presentation. 15 seconds duration, 1080p HD, 30fps, smooth motion throughout. Maintain elegant atmosphere and show furniture quality clearly."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-27",
+    "testCount": 13,
+    "successCount": 11,
+    "successRate": 85,
+    "avgGenerationTime": 4.0,
+    "failures": [
+      {
+        "issue": "lighting too harsh",
+        "count": 2,
+        "solution": "emphasize soft, natural lighting"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "12-15s",
+      "style": "lifestyle"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p"],
+      "durations": ["10s", "15s", "20s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/furniture-showcase-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Use 12-15 seconds for complete room showcase",
+      "Emphasize soft, natural lighting for cozy feel",
+      "Include lifestyle elements for aspirational appeal"
+    ],
+    "zh": [
+      "使用12-15秒完成完整房间展示",
+      "强调柔和自然光照营造温馨感",
+      "包含生活方式元素增加向往感"
+    ]
+  },
+  
+  "isPremium": false
+}

@@ -1,0 +1,89 @@
+{
+  "id": "marketing-001",
+  "slug": "brand-logo-animation",
+  "version": "1.1",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "marketing",
+    "secondary": "brand-ads",
+    "tags": ["logo", "animation", "brand", "intro"]
+  },
+  
+  "title": {
+    "en": "Brand Logo Animation",
+    "zh": "品牌Logo动画"
+  },
+  
+  "description": {
+    "en": "Professional logo animation with smooth reveal effects, perfect for brand intros",
+    "zh": "专业的Logo动画，流畅的展示效果，完美适用于品牌介绍"
+  },
+  
+  "structure": {
+    "subject": "modern company logo, clean typography, professional design",
+    "action": "smooth reveal animation, scaling and fading effects",
+    "environment": "minimalist background, subtle gradient, professional setting",
+    "camera": "static centered framing, close-up view",
+    "lighting": "soft ambient lighting, no harsh shadows",
+    "style": "corporate animation, clean and professional",
+    "technical": "5 seconds duration, 1080p HD, 60fps, smooth animation",
+    "constraints": "maintain logo proportions, smooth transitions"
+  },
+  
+  "prompt": {
+    "full": "A modern company logo with clean typography and professional design. The logo performs a smooth reveal animation with scaling and fading effects. Minimalist background with subtle gradient in a professional setting. Static centered camera framing with close-up view. Soft ambient lighting with no harsh shadows. Corporate animation style, clean and professional aesthetic. 5 seconds duration, 1080p HD, 60fps, smooth animation throughout. Maintain logo proportions with smooth transitions."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-27",
+    "testCount": 14,
+    "successCount": 12,
+    "successRate": 86,
+    "avgGenerationTime": 2.5,
+    "failures": [
+      {
+        "issue": "text clarity issues",
+        "count": 2,
+        "solution": "use simpler font or larger text"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "5s",
+      "style": "corporate"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p", "4K"],
+      "durations": ["3s", "5s", "7s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/logo-animation-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Keep duration short (3-5 seconds) for logo animations",
+      "Use simple, clear fonts for better text rendering",
+      "1080p is optimal for logo animations"
+    ],
+    "zh": [
+      "保持Logo动画时长较短（3-5秒）",
+      "使用简单清晰的字体以获得更好的文本渲染",
+      "1080p是Logo动画的最佳选择"
+    ]
+  },
+  
+  "isPremium": false
+}

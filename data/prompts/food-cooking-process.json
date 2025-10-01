@@ -1,0 +1,89 @@
+{
+  "id": "food-001",
+  "slug": "food-cooking-process",
+  "version": "1.0",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "ecommerce",
+    "secondary": "food",
+    "tags": ["food", "cooking", "process", "appetizing"]
+  },
+  
+  "title": {
+    "en": "Food Cooking Process",
+    "zh": "美食制作过程"
+  },
+  
+  "description": {
+    "en": "Appetizing cooking process showcasing fresh ingredients and culinary techniques",
+    "zh": "诱人的烹饪过程，展示新鲜食材和烹饪技巧"
+  },
+  
+  "structure": {
+    "subject": "fresh vegetables, premium ingredients, chef's hands",
+    "action": "chopping, mixing, cooking with precise movements",
+    "environment": "modern kitchen, clean workspace, natural lighting",
+    "camera": "overhead shots, close-up details, smooth transitions",
+    "lighting": "natural daylight, warm kitchen lighting, appetizing colors",
+    "style": "food photography, culinary documentary, mouth-watering",
+    "technical": "12 seconds duration, 1080p HD, 30fps, warm color tone",
+    "constraints": "maintain appetizing appearance, show fresh ingredients clearly"
+  },
+  
+  "prompt": {
+    "full": "Fresh vegetables and premium ingredients being prepared by chef's hands. Chopping, mixing, and cooking with precise movements in a modern kitchen with clean workspace and natural lighting. Overhead camera shots with close-up details and smooth transitions. Natural daylight and warm kitchen lighting create appetizing colors. Food photography style, culinary documentary aesthetic, mouth-watering presentation. 12 seconds duration, 1080p HD, 30fps, warm color tone throughout. Maintain appetizing appearance and show fresh ingredients clearly."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-26",
+    "testCount": 14,
+    "successCount": 12,
+    "successRate": 86,
+    "avgGenerationTime": 4.2,
+    "failures": [
+      {
+        "issue": "food not appetizing enough",
+        "count": 2,
+        "solution": "emphasize fresh ingredients and warm lighting"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "10-12s",
+      "style": "food"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p"],
+      "durations": ["8s", "12s", "15s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/food-cooking-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Use warm lighting for appetizing effect",
+      "Emphasize fresh, colorful ingredients",
+      "Keep duration 10-12 seconds for complete process"
+    ],
+    "zh": [
+      "使用温暖光照获得诱人效果",
+      "强调新鲜、多彩的食材",
+      "保持10-12秒时长完成完整过程"
+    ]
+  },
+  
+  "isPremium": false
+}

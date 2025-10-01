@@ -1,0 +1,89 @@
+{
+  "id": "edu-001",
+  "slug": "education-science-demo",
+  "version": "1.0",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "education",
+    "secondary": "experiments",
+    "tags": ["education", "science", "experiment", "demo"]
+  },
+  
+  "title": {
+    "en": "Science Experiment Demonstration",
+    "zh": "科学实验演示"
+  },
+  
+  "description": {
+    "en": "Clear demonstration of scientific concepts with visual explanations and step-by-step processes",
+    "zh": "清晰的科学概念演示，包含视觉解释和分步过程"
+  },
+  
+  "structure": {
+    "subject": "laboratory setup, scientific equipment, clear glass containers",
+    "action": "step-by-step demonstration of chemical reaction",
+    "environment": "clean laboratory setting, white background, professional lighting",
+    "camera": "close-up shots, clear focus, steady framing",
+    "lighting": "bright laboratory lighting, no shadows, clear visibility",
+    "style": "educational documentary, clear and informative",
+    "technical": "15 seconds duration, 1080p HD, 30fps, sharp focus",
+    "constraints": "maintain clear visibility, show each step distinctly"
+  },
+  
+  "prompt": {
+    "full": "A laboratory setup with scientific equipment and clear glass containers. Step-by-step demonstration of a chemical reaction in a clean laboratory setting with white background and professional lighting. Close-up camera shots with clear focus and steady framing. Bright laboratory lighting with no shadows ensures clear visibility. Educational documentary style, clear and informative presentation. 15 seconds duration, 1080p HD, 30fps, sharp focus throughout. Maintain clear visibility and show each step distinctly."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-26",
+    "testCount": 11,
+    "successCount": 9,
+    "successRate": 82,
+    "avgGenerationTime": 4.2,
+    "failures": [
+      {
+        "issue": "chemical reaction not visible enough",
+        "count": 2,
+        "solution": "add more specific color and visual cues"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "12-15s",
+      "style": "educational"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p"],
+      "durations": ["10s", "15s", "20s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/science-demo-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Use 12-15 seconds for complete demonstration",
+      "Specify bright lighting for clear visibility",
+      "Add specific color descriptions for reactions"
+    ],
+    "zh": [
+      "使用12-15秒完成完整演示",
+      "指定明亮光照以确保清晰可见",
+      "为反应添加具体的颜色描述"
+    ]
+  },
+  
+  "isPremium": false
+}

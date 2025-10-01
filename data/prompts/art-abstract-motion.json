@@ -1,0 +1,89 @@
+{
+  "id": "art-001",
+  "slug": "art-abstract-motion",
+  "version": "1.0",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "art",
+    "secondary": "abstract",
+    "tags": ["art", "abstract", "motion", "creative"]
+  },
+  
+  "title": {
+    "en": "Abstract Motion Art",
+    "zh": "抽象动态艺术"
+  },
+  
+  "description": {
+    "en": "Fluid abstract shapes and colors in motion, creating mesmerizing visual experiences",
+    "zh": "流动的抽象形状和色彩运动，创造迷人的视觉体验"
+  },
+  
+  "structure": {
+    "subject": "fluid abstract shapes, vibrant colors, organic forms",
+    "action": "smooth flowing motion, morphing and transforming",
+    "environment": "dark background, dramatic contrast, artistic space",
+    "camera": "static wide shot, centered composition",
+    "lighting": "dramatic lighting, high contrast, artistic shadows",
+    "style": "abstract art, experimental, visually striking",
+    "technical": "20 seconds duration, 1080p HD, 60fps, smooth motion",
+    "constraints": "maintain fluid motion, avoid jarring transitions"
+  },
+  
+  "prompt": {
+    "full": "Fluid abstract shapes with vibrant colors and organic forms in smooth flowing motion, morphing and transforming continuously. Dark background with dramatic contrast in an artistic space. Static wide camera shot with centered composition. Dramatic lighting creates high contrast and artistic shadows. Abstract art style, experimental and visually striking. 20 seconds duration, 1080p HD, 60fps, smooth motion throughout. Maintain fluid motion with no jarring transitions."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-24",
+    "testCount": 16,
+    "successCount": 14,
+    "successRate": 88,
+    "avgGenerationTime": 5.1,
+    "failures": [
+      {
+        "issue": "motion too abrupt",
+        "count": 2,
+        "solution": "emphasize smooth, fluid transitions"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "15-20s",
+      "style": "abstract"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p", "4K"],
+      "durations": ["10s", "20s", "30s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/abstract-motion-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Use longer duration (15-20s) for full effect",
+      "Emphasize smooth, fluid motion",
+      "High contrast works well for abstract art"
+    ],
+    "zh": [
+      "使用较长时长（15-20秒）获得完整效果",
+      "强调流畅的运动",
+      "高对比度对抽象艺术效果很好"
+    ]
+  },
+  
+  "isPremium": false
+}

@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://aisora2video.org/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow admin areas (if any)
+Disallow: /admin/
+Disallow: /api/
+
+# Allow all prompt pages
+Allow: /prompts/
+Allow: /about
+Allow: /guide
+Allow: /privacy
+Allow: /terms

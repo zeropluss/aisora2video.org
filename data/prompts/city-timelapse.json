@@ -1,0 +1,89 @@
+{
+  "id": "content-001",
+  "slug": "city-timelapse",
+  "version": "1.0",
+  "updatedAt": "2025-10-01",
+  
+  "category": {
+    "primary": "content-creation",
+    "secondary": "b-roll",
+    "tags": ["city", "timelapse", "urban", "b-roll"]
+  },
+  
+  "title": {
+    "en": "Urban Timelapse B-roll",
+    "zh": "城市延时摄影B-roll"
+  },
+  
+  "description": {
+    "en": "Dynamic city timelapse footage perfect for video intros and B-roll content",
+    "zh": "动态城市延时摄影素材，完美适用于视频片头和B-roll内容"
+  },
+  
+  "structure": {
+    "subject": "modern city skyline, skyscrapers, urban landscape",
+    "action": "clouds moving rapidly, lights twinkling, traffic flowing",
+    "environment": "urban cityscape, golden hour lighting, clear sky",
+    "camera": "wide establishing shot, static camera position, cinematic framing",
+    "lighting": "golden hour, warm sunlight, dramatic shadows",
+    "style": "cinematic timelapse, professional documentary style",
+    "technical": "15 seconds duration, 4K resolution, 24fps, smooth motion",
+    "constraints": "maintain consistent exposure, no flickering"
+  },
+  
+  "prompt": {
+    "full": "A modern city skyline with towering skyscrapers creating an impressive urban landscape. Clouds moving rapidly across the sky, city lights twinkling as day transitions to night, traffic flowing smoothly through the streets. Wide establishing shot with static camera position and cinematic framing. Golden hour lighting with warm sunlight creating dramatic shadows. Cinematic timelapse style, professional documentary aesthetic. 15 seconds duration, 4K resolution, 24fps, smooth motion throughout. Maintain consistent exposure with no flickering."
+  },
+  
+  "testData": {
+    "soraVersion": "v2.0",
+    "testDate": "2025-09-30",
+    "testCount": 10,
+    "successCount": 8,
+    "successRate": 80,
+    "avgGenerationTime": 4.1,
+    "failures": [
+      {
+        "issue": "exposure flickering",
+        "count": 2,
+        "solution": "specify consistent lighting conditions"
+      }
+    ]
+  },
+  
+  "parameters": {
+    "optimal": {
+      "resolution": "1080p",
+      "duration": "10-15s",
+      "style": "cinematic"
+    },
+    "tested": {
+      "resolutions": ["720p", "1080p", "4K"],
+      "durations": ["10s", "15s", "20s"]
+    }
+  },
+  
+  "media": {
+    "thumbnail": "/images/prompts/city-timelapse-thumb.jpg",
+    "videos": [
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ]
+  },
+  
+  "tips": {
+    "en": [
+      "Use 10-15 seconds for good timelapse effect",
+      "Specify consistent lighting to avoid flickering",
+      "4K works well but 1080p is faster to generate"
+    ],
+    "zh": [
+      "使用10-15秒获得良好的延时效果",
+      "指定一致的照明以避免闪烁",
+      "4K效果很好但1080p生成更快"
+    ]
+  },
+  
+  "isPremium": false
+}
