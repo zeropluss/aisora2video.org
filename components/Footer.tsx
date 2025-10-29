@@ -83,6 +83,9 @@ export default function Footer() {
           </div>
         </div>
       </div>
-    </footer>
+              <div className="mt-4 text-center">
+            <a href="https://crystalupscaler.com/" target="_blank" rel="nofollow" className="text-muted-foreground text-sm hover:text-primary">Crystal Upscaler</a>
+          </div>
+        
   )
 }
