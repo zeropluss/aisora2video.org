@@ -80,15 +80,7 @@ export default function Footer() {
               <Link href="/terms" className="text-slate-500 hover:text-primary-600 text-sm transition-colors">
                 Terms of Service
               </Link>
-              <a
-                href="https://crystalupscaler.com/"
-                target="_blank"
-                rel="nofollow"
-                className="text-slate-500 hover:text-primary-600 text-sm transition-colors"
-              >
-                Crystal Upscaler
-              </a>
-            </div>
+</div>
           </div>
         </div>
       </div>
