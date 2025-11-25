@@ -92,6 +92,9 @@ export default function Footer() {
           </div>
         </div>
       </div>
+    <p>
+      <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+    </p>
     </footer>
   )
 }
